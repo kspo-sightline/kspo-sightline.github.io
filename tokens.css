@@ -1,0 +1,33 @@
+/* KRDS(범정부 UI/UX 디자인 시스템) 토큰 값을 옮겨 씀 — KRDS-uiux/krds-uiux resources/css/token/krds_tokens.css (2026-11-22 확인).
+   기관이 누리집에 붙일 때 이름만 바꿔 KRDS 변수로 이어 붙이면 되도록 대응 표를 주석으로 둔다. */
+:root {
+  color-scheme: light;
+  --space-3xs: 2px; --space-2xs: 4px; --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px; --space-3xl: 96px; --space-4xl: 144px;
+  /* KRDS PC 글자 크기(1rem=16px로 환산): body-medium 17px, heading-small 19px, heading-medium 24px, heading-large 32px, heading-xlarge 40px, display-small 36px, display-medium 44px */
+  --text-xs: 0.8125rem; --text-sm: 0.9375rem; --text-md: 1.0625rem; --text-lg: 1.1875rem; --text-xl: 1.5rem; --text-2xl: 2rem; --text-3xl: 2.5rem;
+  --text-display-s: 2.25rem; --text-display: 2.75rem; --text-section: 1.5rem; --text-title: 1.1875rem; --text-lead: 1.1875rem;
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1); --ease-in: cubic-bezier(0.7, 0, 0.84, 0); --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-micro: 120ms; --dur-short: 220ms; --dur-long: 420ms;
+  --color-error: #bd2c0f; --color-success: #1c7a3e;
+  --container: 1200px; --gutter: 40px; --gap-columns: 32px; --section-gap-s: 80px; --section-gap: 120px; --section-gap-l: 160px;
+  --z-base: 1; --z-raised: 10; --z-dropdown: 100; --z-sticky: 200; --z-sticky-nav: 300; --z-modal: 400; --z-toast: 500; --z-tooltip: 600;
+  /* 바탕: gray-0 / gray-5 / gray-10 */
+  --color-paper: #fffefb; --color-paper-2: #f3f1ec; --color-paper-3: #e4e0d6; --color-kraft: #f2ecdf; --color-page: #faf8f3;
+  /* 글자: gray-90 / gray-80 / gray-60(본문 보조, 대비 6.4:1) */
+  --color-ink: #1d1f24; --color-ink-2: #34373e; --color-muted: #595f68;
+  /* 선: gray-20 / gray-50 */
+  --color-rule: #d6d2c8; --color-rule-2: #6f7480;
+  /* 강조: primary-50 / primary-60, 섰을 때 숫자: point-60(대비 6.6:1) */
+  --color-accent: #1b2b4b; --color-accent-2: #0f1c36; --color-accent-ink: #fffefb; --color-focus: #ffbf00; --color-link: #1d4f91; --color-rust: #a3420f;
+  --color-hit: #b0281c; --color-accent-soft: #e8ecf3; --color-hit-soft: #f8ebe8;
+  --color-sheet: #fffefb; --color-night: #1d1f24;
+  --font-display: "Hahmlet Sub", "Pretendard Sub", serif; --font-ui: "Pretendard Sub", "Pretendard", system-ui, sans-serif; --font-hand: "Gaegu Sub", "Pretendard Sub", cursive;
+  --font-body: "Pretendard Sub", "Pretendard GOV", "Pretendard", system-ui, sans-serif;
+  --font-outlier: "Pretendard Sub", "Pretendard", system-ui, sans-serif;
+  /* 모서리: KRDS radius-medium 6px(입력)·large 8px(카드·단추) */
+  --radius-card: 2px; --radius-pill: 4px; --rule-hair: 1px; --rule-bar: 2px; --shadow-card: 0 1px 2px rgba(19, 20, 22, 0.06), 0 4px 16px rgba(19, 20, 22, 0.06);
+
+  /* 11-22 sloplint 정리: style.css에 흩어져 있던 손그림·종이·꼬리말 색을 토큰으로 */
+  --color-invalid: #d63d4a; --color-lede-dark: #e6e8ea; --color-util: #ecebe6; --color-sketch: #26231f; --color-sketch-2: #6a655c; --color-hatch: #b9b0a0; --color-sightline: #f6d98a; --color-sketch-3: #4a463f; --color-sketch-4: #5d5850; --color-card: #fffdf8; --color-frame: #c9c1b1; --color-frame-2: #d9d1c1; --color-t13: rgba(40, 32, 20, 0.45); --color-t14: rgba(27, 43, 75, 0.45); --color-photo-bg: #101114; --color-step-dim: #646a73; --color-row-mark: #eef0f4; --color-foot: #1b2433; --color-foot-ink: #e8e6e0; --color-foot-ink-2: #d5d3cc; --color-frame-3: #d9cfbb; --color-t22: rgba(40, 32, 20, 0.5); --color-card-2: #fdf9f0; --color-t24: rgba(253, 249, 240, 0.85); --color-t25: rgba(10, 11, 18, 0.55); --color-t26: rgba(255, 255, 255, 0.25);
+  --tracking-display: -0.01em; --display-weight: 700;
+}

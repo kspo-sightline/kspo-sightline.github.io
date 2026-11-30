@@ -1,0 +1,822 @@
+{
+ "dome_events": [
+  {
+   "title": "세븐틴 월드 투어",
+   "year": 2019,
+   "artist": "세븐틴",
+   "kind": "콘서트"
+  },
+  {
+   "title": "TVXO! concert !!",
+   "year": 2019,
+   "artist": "유노윤호, 최강창민",
+   "kind": "콘서트"
+  },
+  {
+   "title": "엑소(EXO) 콘서트",
+   "year": 2019,
+   "artist": "엑소(EXO)",
+   "kind": "콘서트"
+  },
+  {
+   "title": "2019 ShinHwa 21st Anniversary Concert Chapter4",
+   "year": 2019,
+   "artist": "신화",
+   "kind": "콘서트"
+  },
+  {
+   "title": "AB6IX 1st WORLD TOUR GIXENSE IN SEOUL",
+   "year": 2019,
+   "artist": "AB6IX",
+   "kind": "콘서트"
+  },
+  {
+   "title": "LOVE PAGE(2019 NUEST FAN MEETING)",
+   "year": 2019,
+   "artist": "뉴이스트",
+   "kind": "그 밖의 공연"
+  },
+  {
+   "title": "체인스모커스 내한공연",
+   "year": 2019,
+   "artist": "체인스모커스",
+   "kind": "콘서트"
+  },
+  {
+   "title": "WINNER CROSS TOUR IN SEOUL",
+   "year": 2019,
+   "artist": "위너",
+   "kind": "콘서트"
+  },
+  {
+   "title": "EXO PLANET #5",
+   "year": 2019,
+   "artist": "EXO",
+   "kind": "그 밖의 공연"
+  },
+  {
+   "title": "JESSIE J",
+   "year": 2019,
+   "artist": "JESSIE J",
+   "kind": "그 밖의 공연"
+  },
+  {
+   "title": "Segno in Seoul",
+   "year": 2019,
+   "artist": "뉴이스트",
+   "kind": "콘서트"
+  },
+  {
+   "title": "트로이 시반 내한공연",
+   "year": 2019,
+   "artist": "트로이 시반",
+   "kind": "콘서트"
+  },
+  {
+   "title": "dlwlrma 이지금 아이유콘서트",
+   "year": 2018,
+   "artist": "아이유",
+   "kind": "콘서트"
+  },
+  {
+   "title": "사라브라이트만 내한공연",
+   "year": 2016,
+   "artist": "사라브라이트만",
+   "kind": "콘서트"
+  },
+  {
+   "title": "안드레아 보첼리 내한공연",
+   "year": 2016,
+   "artist": "안드레아 보첼리",
+   "kind": "콘서트"
+  },
+  {
+   "title": "BED(브라운아이드소울) 콘서트",
+   "year": 2016,
+   "artist": "브라운아이드소울",
+   "kind": "콘서트"
+  },
+  {
+   "title": "XIA 5TH ASIA TOUR CONCERT",
+   "year": 2016,
+   "artist": "김준수",
+   "kind": "콘서트"
+  },
+  {
+   "title": "TOY YOUHEEYEOP 7집발매기념 콘서트",
+   "year": 2015,
+   "artist": "유희열",
+   "kind": "콘서트"
+  },
+  {
+   "title": "VIIXX LIVE FANTASIA UTOPIA",
+   "year": 2015,
+   "artist": "빅스",
+   "kind": "콘서트"
+  },
+  {
+   "title": "임재범 30주년 콘서트",
+   "year": 2015,
+   "artist": "임재범",
+   "kind": "콘서트"
+  },
+  {
+   "title": "WWIC SEOUL (위너 콘서트)",
+   "year": 2015,
+   "artist": "위너",
+   "kind": "콘서트"
+  },
+  {
+   "title": "싸이 콘서트",
+   "year": 2015,
+   "artist": "싸이",
+   "kind": "콘서트"
+  },
+  {
+   "title": "2014 SHINEE WORLD CONCERT",
+   "year": 2014,
+   "artist": "샤이니",
+   "kind": "콘서트"
+  },
+  {
+   "title": "SHINHWA 16TH ANNIVERSARY CONCERT HERE",
+   "year": 2014,
+   "artist": "신화",
+   "kind": "콘서트"
+  },
+  {
+   "title": "TVXO SPECIAL LIVE TOUR IN SEOUL TISTORY",
+   "year": 2014,
+   "artist": "TVXO 동방신기",
+   "kind": "콘서트"
+  },
+  {
+   "title": "싼티클로스 올나잇스탠드 2014 싸이 콘서트",
+   "year": 2014,
+   "artist": "싸이",
+   "kind": "콘서트"
+  },
+  {
+   "title": "2014 BIGBANG IN SEOUL",
+   "year": 2014,
+   "artist": "빅뱅",
+   "kind": "콘서트"
+  },
+  {
+   "title": "2014-2015 SEOTAIJI BAND CONCERT TOUR",
+   "year": 2014,
+   "artist": "서태지",
+   "kind": "콘서트"
+  },
+  {
+   "title": "싸이 콘서트",
+   "year": 2014,
+   "artist": "싸이",
+   "kind": "콘서트"
+  },
+  {
+   "title": "All That Skate 2014",
+   "year": 2014,
+   "artist": "김연아",
+   "kind": "그 밖의 공연"
+  },
+  {
+   "title": "All That Skate 2013",
+   "year": 2013,
+   "artist": "김연아/조애니로셔트/애슐리와그너/김해진/커트 브라우닝/스테판 랑비엘/하비에르 페르난데스/김진서/알리오나 사브첸코&로빈졸코비/타티아나볼로소자&막심 트란코프",
+   "kind": "그 밖의 공연"
+  },
+  {
+   "title": "신화 15th 콘서트",
+   "year": 2013,
+   "artist": "신화",
+   "kind": "콘서트"
+  },
+  {
+   "title": "2013 인피니티 1ST 월드투어",
+   "year": 2013,
+   "artist": "인피니티",
+   "kind": "콘서트"
+  },
+  {
+   "title": "G-Dragon 2013 1st. world tour",
+   "year": 2013,
+   "artist": "지드레곤",
+   "kind": "콘서트"
+  },
+  {
+   "title": "2013 INFINITE 인피니티 무한대집회",
+   "year": 2013,
+   "artist": "인피니티",
+   "kind": "그 밖의 공연"
+  },
+  {
+   "title": "버스커",
+   "year": 2013,
+   "artist": "버스커버스커",
+   "kind": "그 밖의 공연"
+  },
+  {
+   "title": "2013 THE 신승훈 SHOW GREAT WAVE",
+   "year": 2013,
+   "artist": "신승훈",
+   "kind": "콘서트"
+  },
+  {
+   "title": "굿바이 패티(패티김 공식은퇴공연 그랜드파이널 서울)",
+   "year": 2013,
+   "artist": "패키김",
+   "kind": "그 밖의 공연"
+  },
+  {
+   "title": "2013 1st WORLD TOUR G-DRAGON(ONE OF A KIND)",
+   "year": 2013,
+   "artist": "G-DRAGON",
+   "kind": "콘서트"
+  },
+  {
+   "title": "10CM 2집발매기념 콘서트",
+   "year": 2013,
+   "artist": "10CM",
+   "kind": "콘서트"
+  },
+  {
+   "title": "신화 콘서트 THE RETURN",
+   "year": 2012,
+   "artist": "신화",
+   "kind": "콘서트"
+  },
+  {
+   "title": "스팅 내한공연",
+   "year": 2012,
+   "artist": "스팅",
+   "kind": "콘서트"
+  },
+  {
+   "title": "BEST BEAUTIFUL SHOW(비스트 콘서트)",
+   "year": 2012,
+   "artist": "비스트",
+   "kind": "콘서트"
+  },
+  {
+   "title": "성시경콘서트 2012  마지막 하루",
+   "year": 2012,
+   "artist": "성시경",
+   "kind": "콘서트"
+  },
+  {
+   "title": "2012 이승기 희망콘서트 ‘BALLAD歌’",
+   "year": 2012,
+   "artist": "이승기",
+   "kind": "콘서트"
+  },
+  {
+   "title": "2012 김범수 & 박정현 콘서트",
+   "year": 2012,
+   "artist": "김범수, 박정현",
+   "kind": "콘서트"
+  },
+  {
+   "title": "2012 패티김 콘서트 이별",
+   "year": 2012,
+   "artist": "패티김",
+   "kind": "콘서트"
+  },
+  {
+   "title": "Nikon과 함께하는 [New Evolution] 2ne1 Global Tour",
+   "year": 2012,
+   "artist": "2ne1",
+   "kind": "콘서트"
+  },
+  {
+   "title": "BROWN EYED SOUL SOUL LiVE",
+   "year": 2012,
+   "artist": "BROWN EYED SOUl(브라운아이즈소울)",
+   "kind": "콘서트"
+  },
+  {
+   "title": "TVXQ! Live World Tour CATCH ME in Seoul",
+   "year": 2012,
+   "artist": "동방신기TVXQ! (유노윤호, 최강창민)",
+   "kind": "콘서트"
+  },
+  {
+   "title": "All That Skate 2012",
+   "year": 2012,
+   "artist": "김연아 등",
+   "kind": "그 밖의 공연"
+  },
+  {
+   "title": "RAIN THE BEST SHOW(비콘서트)",
+   "year": 2011,
+   "artist": "비",
+   "kind": "콘서트"
+  },
+  {
+   "title": "2011 인순이 콘서트 <The Fantasia>",
+   "year": 2011,
+   "artist": "인순이",
+   "kind": "콘서트"
+  },
+  {
+   "title": "에릭클랩튼 내한공연",
+   "year": 2011,
+   "artist": "Eric clapton(에릭클랩튼)",
+   "kind": "콘서트"
+  },
+  {
+   "title": "현대카드 슈퍼콘서트 14 MAROON5",
+   "year": 2011,
+   "artist": "MAROON5",
+   "kind": "콘서트"
+  },
+  {
+   "title": "2011 성시경 콘서트 처음",
+   "year": 2011,
+   "artist": "성시경",
+   "kind": "콘서트"
+  },
+  {
+   "title": "김장훈 싸이의 완타치 형제의 난",
+   "year": 2011,
+   "artist": "김장훈, 싸이",
+   "kind": "그 밖의 공연"
+  },
+  {
+   "title": "super Junior World Tour Super Show4",
+   "year": 2011,
+   "artist": "슈퍼주니어",
+   "kind": "콘서트"
+  },
+  {
+   "title": "SOUL FEVER BROWNEYED SOUL",
+   "year": 2011,
+   "artist": "BROWNEYED SOUL",
+   "kind": "그 밖의 공연"
+  },
+  {
+   "title": "sentimental city(박정현, 서인국, 존박)",
+   "year": 2010,
+   "artist": "박정현, 서인국, 존박",
+   "kind": "그 밖의 공연"
+  },
+  {
+   "title": "2100 JYP NATION (TRAM PLAY)",
+   "year": 2010,
+   "artist": "박진영, 임정희, 원더걸즈, JOo, 2PM, 미스에이, 산이",
+   "kind": "그 밖의 공연"
+  },
+  {
+   "title": "2010 박진영 나쁜파티 The Dancer",
+   "year": 2010,
+   "artist": "박진영",
+   "kind": "그 밖의 공연"
+  },
+  {
+   "title": "이문세 the Best",
+   "year": 2010,
+   "artist": "이문세",
+   "kind": "그 밖의 공연"
+  },
+  {
+   "title": "엔니오 모리꼬네 시나마 콘체르토 PART 2",
+   "year": 2009,
+   "artist": "엔니오 모리꼬네",
+   "kind": "그 밖의 공연"
+  },
+  {
+   "title": "황제의 귀환 오아시스 내한공연 Live in Seoul",
+   "year": 2009,
+   "artist": "OASIS(오아시스)",
+   "kind": "콘서트"
+  },
+  {
+   "title": "THE CARNIVAL(이적+김동률)",
+   "year": 2008,
+   "artist": "이적, 김동률",
+   "kind": "그 밖의 공연"
+  },
+  {
+   "title": "KIMDONGRYU(김동률) 콘서트",
+   "year": 2008,
+   "artist": "김동률",
+   "kind": "콘서트"
+  },
+  {
+   "title": "larc-en-ciel LIVE in Seoul",
+   "year": 2008,
+   "artist": "라르크 앙 씨엘(하이도, 테츠야, 켄, 유키히로)",
+   "kind": "콘서트"
+  },
+  {
+   "title": "2008 자우림 전국투어 콘서트 Midnight Express",
+   "year": 2008,
+   "artist": "자우림",
+   "kind": "콘서트"
+  },
+  {
+   "title": "신화 콘서트",
+   "year": 2008,
+   "artist": "신화",
+   "kind": "콘서트"
+  },
+  {
+   "title": "The Soul Concert 영혼의 감성을 울리는 하모니",
+   "year": 2008,
+   "artist": "박효신, 정엽, 거미, 휘성",
+   "kind": "콘서트"
+  },
+  {
+   "title": "Judas Priest Live In Korea(주다스 프리스트 첫 내한공연)",
+   "year": 2008,
+   "artist": "Judas Priest(주다스 프리스트)",
+   "kind": "콘서트"
+  },
+  {
+   "title": "SG WANNA BE+ 전국투어 콘서트 서울앵콜 (The Final Show)",
+   "year": 2008,
+   "artist": "SG WANNA BE(SG워너비)",
+   "kind": "콘서트"
+  },
+  {
+   "title": "이승환 콘서트 <라스트 슈퍼히어로>",
+   "year": 2008,
+   "artist": "이승환",
+   "kind": "콘서트"
+  },
+  {
+   "title": "광끼의 갓 싸이 2019",
+   "year": null,
+   "artist": "psy(싸이)",
+   "kind": "그 밖의 공연"
+  }
+ ],
+ "dome_kinds": {
+  "콘서트": 57,
+  "그 밖의 공연": 18
+ },
+ "poster_ref_date": "2025-05-08",
+ "recent": [
+  {
+   "title": "Grand Mint Festival 2026",
+   "date": "2026-10-17",
+   "kind": "콘서트",
+   "dome_in_title": false
+  },
+  {
+   "title": "2026 AKMU CONCERT [Paradise of Rumors]",
+   "date": "2026-10-09",
+   "kind": "콘서트",
+   "dome_in_title": false
+  },
+  {
+   "title": "＂IDOL1ST KENTY＂ ASIA TOUR 2026 in SEOUL",
+   "date": "2026-10-03",
+   "kind": "콘서트",
+   "dome_in_title": false
+  },
+  {
+   "title": "2026 &TEAM CONCERT TOUR ‘BLAZE THE WAY’ ENCORE in KSPO DOME",
+   "date": "2026-10-03",
+   "kind": "콘서트",
+   "dome_in_title": true
+  },
+  {
+   "title": "2026 Redoor 〈Memory〉",
+   "date": "2026-09-26",
+   "kind": "그 밖의 공연",
+   "dome_in_title": false
+  },
+  {
+   "title": "Silica Gel Asia Tour 〈Syn.THE.Size: Ballad of You〉 in Seoul",
+   "date": "2026-09-26",
+   "kind": "콘서트",
+   "dome_in_title": false
+  },
+  {
+   "title": "2026 Kim Yong-bin Concert 'SERENADE'",
+   "date": "2026-09-19",
+   "kind": "콘서트",
+   "dome_in_title": false
+  },
+  {
+   "title": "2026 izna Concert Tour: WHO DAT GIRL？in SEOUL",
+   "date": "2026-09-19",
+   "kind": "콘서트",
+   "dome_in_title": false
+  },
+  {
+   "title": "NCT 127 5TH TOUR ‘NEO CITY : SEOUL - THE REDLINE’",
+   "date": "2026-09-18",
+   "kind": "콘서트",
+   "dome_in_title": false
+  },
+  {
+   "title": "2026 Sung Si Kyung with friends ［So, today］",
+   "date": "2026-09-05",
+   "kind": "그 밖의 공연",
+   "dome_in_title": false
+  },
+  {
+   "title": "2026 DONGHAE 1ST SOLO ENCORE CONCERT [ALIVE] in SEOUL",
+   "date": "2026-09-04",
+   "kind": "콘서트",
+   "dome_in_title": false
+  },
+  {
+   "title": "Jeon Yu Jin 2nd Fan Concert 'TWENTY-ONE'",
+   "date": "2026-08-29",
+   "kind": "콘서트",
+   "dome_in_title": false
+  },
+  {
+   "title": "“SHOWMANSHIP SEASON 2” ENCORE",
+   "date": "2026-08-29",
+   "kind": "콘서트",
+   "dome_in_title": false
+  },
+  {
+   "title": "Active singer 3 with family festival〈현역가왕3〉with 현역가왕 패밀리 페스티벌 - 서울",
+   "date": "2026-08-22",
+   "kind": "콘서트",
+   "dome_in_title": false
+  },
+  {
+   "title": "Steve Lacy: Oh yeah? Asia Tour in Seoul",
+   "date": "2026-08-19",
+   "kind": "콘서트",
+   "dome_in_title": false
+  },
+  {
+   "title": "live ICON 9 : ONEWE X Dragon Pony",
+   "date": "2026-08-17",
+   "kind": "콘서트",
+   "dome_in_title": false
+  },
+  {
+   "title": "THORNAPPLE Concert 'My Century' - Seoul",
+   "date": "2026-08-15",
+   "kind": "콘서트",
+   "dome_in_title": false
+  },
+  {
+   "title": "Kodaline - Farewell Tour in Seoul",
+   "date": "2026-08-12",
+   "kind": "콘서트",
+   "dome_in_title": false
+  },
+  {
+   "title": "ITZY The 5th Fan Meeting 있지 믿지, 날자! “ALL IN, MIDZY”",
+   "date": "2026-08-07",
+   "kind": "그 밖의 공연",
+   "dome_in_title": false
+  },
+  {
+   "title": "OFFICIAL HIGE DANDISM ASIA TOUR 2026",
+   "date": "2026-08-07",
+   "kind": "콘서트",
+   "dome_in_title": false
+  },
+  {
+   "title": "LiVE is Smile Always～15～ in Seoul",
+   "date": "2026-08-01",
+   "kind": "콘서트",
+   "dome_in_title": false
+  },
+  {
+   "title": "Stray Kids World Tour 〈RUN IT SEOUL〉",
+   "date": "2026-07-25",
+   "kind": "콘서트",
+   "dome_in_title": false
+  },
+  {
+   "title": "2026 SUPER JUNIOR-83z FANCON TOUR [1983]",
+   "date": "2026-07-24",
+   "kind": "콘서트",
+   "dome_in_title": false
+  },
+  {
+   "title": "natori ONE-MAN LIVE TOUR ‘Koshin (March)’ in Seoul",
+   "date": "2026-07-18",
+   "kind": "콘서트",
+   "dome_in_title": false
+  },
+  {
+   "title": "BOYNEXTDOOR TOUR ‘KNOCK ON Vol.2’ IN SEOUL",
+   "date": "2026-07-17",
+   "kind": "콘서트",
+   "dome_in_title": false
+  },
+  {
+   "title": "TWICE 〈THIS IS FOR〉 WORLD TOUR FINALE in SEOUL",
+   "date": "2026-06-04",
+   "kind": "콘서트",
+   "dome_in_title": false
+  },
+  {
+   "title": "DAY6 10th Anniversary Tour〈The DECADE〉FINALE in SEOUL",
+   "date": "2026-06-04",
+   "kind": "콘서트",
+   "dome_in_title": false
+  },
+  {
+   "title": "2026 TWS TOUR＇24/7:FOR:YOU＇IN SEOUL",
+   "date": "2026-06-04",
+   "kind": "콘서트",
+   "dome_in_title": false
+  },
+  {
+   "title": "NELL X REDOOR : MINTPAPER 20th SPECIAL LIVE",
+   "date": "2026-05-21",
+   "kind": "콘서트",
+   "dome_in_title": false
+  },
+  {
+   "title": "BOYNEXTDOOR TOUR ‘KNOCK ON Vol.2’ IN SEOUL",
+   "date": "2026-05-21",
+   "kind": "콘서트",
+   "dome_in_title": false
+  },
+  {
+   "title": "2026 TWS TOUR ＇24/7:FOR:YOU＇ IN SEOUL",
+   "date": "2026-05-21",
+   "kind": "콘서트",
+   "dome_in_title": false
+  },
+  {
+   "title": "OFFICIAL HIGE DANDISM ASIA TOUR 2026 - Seoul",
+   "date": "2026-05-21",
+   "kind": "콘서트",
+   "dome_in_title": false
+  },
+  {
+   "title": "Chang Kiha X Car, the garden : MINTPAPER 20th",
+   "date": "2026-05-21",
+   "kind": "그 밖의 공연",
+   "dome_in_title": false
+  },
+  {
+   "title": "TOUCHED X DRAGON PONY: MINTPAPER 20th SPECIAL",
+   "date": "2026-05-21",
+   "kind": "그 밖의 공연",
+   "dome_in_title": false
+  },
+  {
+   "title": "Lilas LIVE TOUR 2026 “Laugh” in Seoul",
+   "date": "2026-04-23",
+   "kind": "콘서트",
+   "dome_in_title": false
+  },
+  {
+   "title": "- The Trilogy I - 2026 SHINee WORLD VIII : [THE INVERT]",
+   "date": "2026-04-23",
+   "kind": "콘서트",
+   "dome_in_title": false
+  },
+  {
+   "title": "LiVE is Smile Always～15～ in Seoul",
+   "date": "2026-04-07",
+   "kind": "콘서트",
+   "dome_in_title": false
+  },
+  {
+   "title": "2026 XIA 6TH ASIA TOUR CONCERT ‘GRAVITY’ IN SEOUL",
+   "date": "2026-04-07",
+   "kind": "콘서트",
+   "dome_in_title": false
+  },
+  {
+   "title": "ENHYPEN WORLD TOUR ‘BLOOD SAGA’ IN SEOUL",
+   "date": "2026-04-07",
+   "kind": "콘서트",
+   "dome_in_title": false
+  },
+  {
+   "title": "Kodaline - Farewell Tour in Seoul",
+   "date": "2026-03-30",
+   "kind": "콘서트",
+   "dome_in_title": false
+  }
+ ],
+ "recent_kinds": {
+  "콘서트": 246,
+  "그 밖의 공연": 39,
+  "경기·대회": 1
+ },
+ "recent_n": 286,
+ "arrive": {
+  "event_days": [
+   "2024-07-20",
+   "2024-07-21"
+  ],
+  "n_days": 31,
+  "median_peak": 982,
+  "hour_event_avg": {
+   "6": 66,
+   "7": 114,
+   "8": 333,
+   "9": 376,
+   "10": 533,
+   "11": 294,
+   "12": 336,
+   "13": 536,
+   "14": 508,
+   "15": 716,
+   "16": 800,
+   "17": 330,
+   "18": 152,
+   "19": 110,
+   "20": 126,
+   "21": 83,
+   "22": 31,
+   "23": 16
+  },
+  "hour_other_avg": {
+   "6": 266,
+   "7": 166,
+   "8": 447,
+   "9": 398,
+   "10": 391,
+   "11": 217,
+   "12": 239,
+   "13": 365,
+   "14": 280,
+   "15": 268,
+   "16": 246,
+   "17": 259,
+   "18": 256,
+   "19": 283,
+   "20": 249,
+   "21": 58,
+   "22": 24,
+   "23": 11
+  },
+  "stay_median_min_15_19": 169
+ },
+ "congestion": {
+  "n": 699,
+  "from": "2025-02-12",
+  "to": "2026-08-12",
+  "zone_full": {
+   "P6": 35,
+   "P5": 32,
+   "P4": 31,
+   "P11": 27,
+   "P2": 26,
+   "P8": 25,
+   "P1B": 21,
+   "P9": 19,
+   "P1A": 18,
+   "P7": 17,
+   "P10": 12
+  },
+  "hour_full": {
+   "0": 7,
+   "1": 0,
+   "2": 0,
+   "3": 0,
+   "4": 0,
+   "5": 0,
+   "6": 0,
+   "7": 0,
+   "8": 0,
+   "9": 6,
+   "10": 17,
+   "11": 19,
+   "12": 12,
+   "13": 59,
+   "14": 53,
+   "15": 51,
+   "16": 27,
+   "17": 10,
+   "18": 0,
+   "19": 0,
+   "20": 2,
+   "21": 0,
+   "22": 0,
+   "23": 0
+  }
+ },
+ "faq": [
+  {
+   "q": "주차장 이용 및 요금은 어떻게 되나요",
+   "a": "올림픽공원의 주차장은 주차시간에 비례해 요금을 정산·지불하는 후불제이며 일반승용차의 경우 10분당 600원씩 요금이 부과됩니다경차 장애인 국가유공자 저공해 다자녀(3자녀 이상) 차량은 이용요금이 50% 할인되며 다자녀(2자녀)는 25% 할인됩니다대형차량(25인승 이상 25톤 이상)은 10분당 1200원씩 요금이 부과됩니다각각의 요금제는 1회 요금제이며 출차하셨다가 다시 입차하실 경우 주차요금을 다시 내셔야 하오니 이점 유의하시기 바랍니다",
+   "date": "2024-08-08"
+  },
+  {
+   "q": "주차 예상 소요 시간은 어느 정도인가요",
+   "a": "공연시간 임박해서는 공원주변이 많이 혼잡하여 1시간가량 여유를 가지셔야 하며 가급적이면 대중교통을 이용하여 주시기 바랍니다",
+   "date": "2024-07-09"
+  },
+  {
+   "q": "주차 후 공연장까지 오는 방법은 어떻게 되나요",
+   "a": "주차장 바로 가까운 곳에 공연장이 있습니다어렵지 않게 찾아오실 수 있으시며 도보로 5분 정도 소요 됩니다 공연장과 가까운 주차장을 찾아보시려면 올림픽공원 홈페이지 내 공원가이드 → 교통 및 주차안내 [바로가기] 참고해주시기 바랍니다",
+   "date": "2024-07-09"
+  },
+  {
+   "q": "휠체어 이용자 주차구역은 어디에 있나요",
+   "a": "각 주차장내에 장애인 이용구역 안내문이 부착되어 있습니다",
+   "date": "2016-05-03"
+  }
+ ]
+}
